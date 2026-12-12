@@ -1,4 +1,4 @@
-fastapi==0.165.0
+fastapi==0.166.0
 google-adk==2.16.0
 google-genai==3.6.1
 gunicorn==27.0.1
