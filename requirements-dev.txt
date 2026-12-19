@@ -3,4 +3,4 @@ pyrefly==1.5.3
 pytest==9.2.0
 pytest-asyncio==1.5.0
 pytest-env==1.9.1
-ruff==0.17.6
+ruff==0.17.7
