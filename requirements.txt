@@ -1,6 +1,6 @@
 fastapi==0.166.0
 google-adk==2.16.0
-google-genai==3.8.0
+google-genai==3.10.0
 gunicorn==27.0.1
 httpx==0.29.0
 jinja2==3.1.6
